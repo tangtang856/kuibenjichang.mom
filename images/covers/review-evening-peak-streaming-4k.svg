@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" fill="#ECFDF5" />
+  <rect x="36" y="36" width="728" height="378" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  
+        <rect x="520" y="250" width="32" height="40" rx="6" fill="#D1FAE5" stroke="#047857" stroke-width="2" />
+        <rect x="568" y="235" width="32" height="55" rx="6" fill="#047857" fill-opacity="0.7" />
+        <rect x="616" y="245" width="32" height="45" rx="6" fill="#047857" />
+        <rect x="664" y="230" width="32" height="60" rx="6" fill="#064E3B" />
+  <rect x="72" y="84" width="108" height="34" rx="17" fill="#D1FAE5" />
+  <text x="126" y="106" text-anchor="middle" fill="#047857" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评</text>
+  <rect x="192" y="84" width="116" height="34" rx="17" fill="#F1F5F9" />
+  <text x="250" y="106" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">实测 9.3 / 10</text>
+  <text x="72" y="182" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">晚高峰 4K 流媒体专项测评：哪些低</text>
+  <text x="72" y="226" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">价专线节点能稳住高码率播放</text>
+  <text x="72" y="346" fill="#64748B" font-family="ui-monospace, monospace" font-size="16">kuibenjichang.mom · NO.052</text>
+</svg>

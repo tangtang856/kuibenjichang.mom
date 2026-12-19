@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" fill="#F0FDFA" />
+  <rect x="36" y="36" width="728" height="378" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  
+        <circle cx="590" cy="140" r="65" fill="#CCFBF1" />
+        <circle cx="680" cy="240" r="45" fill="#0F766E" fill-opacity="0.18" />
+        <line x1="590" y1="140" x2="680" y2="240" stroke="#0F766E" stroke-width="3" />
+        <line x1="590" y1="140" x2="540" y2="260" stroke="#0F766E" stroke-width="2" stroke-dasharray="6 5" />
+        <circle cx="590" cy="140" r="14" fill="#0F766E" />
+        <circle cx="680" cy="240" r="10" fill="#134E4A" />
+        <circle cx="540" cy="260" r="9" fill="#0F766E" />
+  <rect x="72" y="84" width="108" height="34" rx="17" fill="#CCFBF1" />
+  <text x="126" y="106" text-anchor="middle" fill="#0F766E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">机场测评</text>
+  <rect x="192" y="84" width="116" height="34" rx="17" fill="#F1F5F9" />
+  <text x="250" y="106" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">实测 9.6 / 10</text>
+  <text x="72" y="182" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">高性价比大流量机场实测：微风网络 B</text>
+  <text x="72" y="226" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">reezenet 晚高峰与 200…</text>
+  <text x="72" y="346" fill="#64748B" font-family="ui-monospace, monospace" font-size="16">kuibenjichang.mom · NO.031</text>
+</svg>

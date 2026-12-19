@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" fill="#F5F3FF" />
+  <rect x="36" y="36" width="728" height="378" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+  
+        <circle cx="590" cy="140" r="65" fill="#EDE9FE" />
+        <circle cx="680" cy="240" r="45" fill="#6D28D9" fill-opacity="0.18" />
+        <line x1="590" y1="140" x2="680" y2="240" stroke="#6D28D9" stroke-width="3" />
+        <line x1="590" y1="140" x2="540" y2="260" stroke="#6D28D9" stroke-width="2" stroke-dasharray="6 5" />
+        <circle cx="590" cy="140" r="14" fill="#6D28D9" />
+        <circle cx="680" cy="240" r="10" fill="#4C1D95" />
+        <circle cx="540" cy="260" r="9" fill="#6D28D9" />
+  <rect x="72" y="84" width="108" height="34" rx="17" fill="#EDE9FE" />
+  <text x="126" y="106" text-anchor="middle" fill="#6D28D9" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">知识库</text>
+  <rect x="192" y="84" width="116" height="34" rx="17" fill="#F1F5F9" />
+  <text x="250" y="106" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">4 分钟</text>
+  <text x="72" y="182" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">直连、中转与 IEPL/IPLC 专</text>
+  <text x="72" y="226" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">线有什么区别？普通读者一文看懂</text>
+  <text x="72" y="346" fill="#64748B" font-family="ui-monospace, monospace" font-size="16">kuibenjichang.mom · NO.061</text>
+</svg>

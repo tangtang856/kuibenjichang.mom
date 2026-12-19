@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>使用教程 — 亏本机场推荐</title>
+  <meta name="description" content="面向普通读者的客户端配置、订阅导入与分流规则操作指南。" />
+  <meta name="keywords" content="亏本机场推荐, 机场节点, 机场推荐, 机场测评, kuibenjichang.mom" />
+  <link rel="canonical" href="https://kuibenjichang.mom/tutorials/index.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="亏本机场推荐" />
+  <meta property="og:title" content="使用教程 — 亏本机场推荐" />
+  <meta property="og:description" content="面向普通读者的客户端配置、订阅导入与分流规则操作指南。" />
+  <meta property="og:url" content="https://kuibenjichang.mom/tutorials/index.html" />
+  <meta property="og:image" content="https://kuibenjichang.mom/images/og-cover.svg" />
+  
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="使用教程 — 亏本机场推荐" />
+  <meta name="twitter:description" content="面向普通读者的客户端配置、订阅导入与分流规则操作指南。" />
+  <meta name="twitter:image" content="https://kuibenjichang.mom/images/og-cover.svg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://kuibenjichang.mom/"},{"@type":"ListItem","position":2,"name":"使用教程"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"使用教程","description":"面向普通读者的客户端配置、订阅导入与分流规则操作指南。","url":"https://kuibenjichang.mom/tutorials/index.html"}</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主要内容</a>
+  <header class="vp-navbar">
+    <div class="vp-navbar-inner">
+      <a href="../index.html" class="brand-logo" aria-label="亏本机场推荐 首页">
+        <img src="../favicon.svg" alt="" width="28" height="28" aria-hidden="true" />
+        <span>亏本机场推荐</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+          <a href="../brands/index.html">机场品牌</a>
+          <a href="../recommendations/index.html">机场推荐</a>
+          <a href="../rankings/index.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../knowledge/index.html">知识库</a>
+          <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <div class="vp-contact-wrap">
+          <button type="button" class="vp-contact-btn" aria-expanded="false" aria-controls="contact-menu-panel" id="contact-menu-toggle">
+            <span aria-hidden="true">💬</span>
+            <span>联络我们</span>
+          </button>
+          <div class="vp-contact-panel" id="contact-menu-panel" role="dialog" aria-label="联络方式">
+            <div class="vp-contact-panel-head">
+              <strong>商务合作与资料勘误</strong>
+              <span>欢迎通过以下官方渠道与编辑部取得联系</span>
+            </div>
+            <div class="vp-contact-actions">
+              <a href="mailto:xintangtang888@gmail.com" class="vp-contact-item">
+                <div>
+                  <div class="vp-contact-item-title">Gmail 电子邮件</div>
+                  <div class="vp-contact-item-sub">xintangtang888@gmail.com</div>
+                </div>
+                <span class="badge">发邮件 →</span>
+              </a>
+              <a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer" class="vp-contact-item">
+                <div>
+                  <div class="vp-contact-item-title">Telegram 即时联络</div>
+                  <div class="vp-contact-item-sub">@xintangtang</div>
+                </div>
+                <span class="badge badge-success">打开 TG →</span>
+              </a>
+            </div>
+            <div style="margin-top: 0.75rem; padding-top: 0.65rem; border-top: 1px solid var(--vp-c-divider); text-align: right; font-size: 0.8rem;">
+              <a href="../contact/index.html" style="font-weight: 600;">查看完整联系说明 →</a>
+            </div>
+          </div>
+        </div>
+        <a href="../search/index.html" class="search-link-btn" aria-label="站内搜索">
+          <span aria-hidden="true">🔍</span>
+          <span>搜索</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-panel" id="mobile-menu-toggle">
+          菜单
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav-panel" aria-label="移动端导航">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html">首页</a></li>
+        <li><a href="../brands/index.html">机场品牌</a></li>
+        <li><a href="../recommendations/index.html">机场推荐</a></li>
+        <li><a href="../rankings/index.html">机场排行</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../knowledge/index.html">知识库</a></li>
+        <li><a href="../tutorials/index.html" aria-current="page">使用教程</a></li>
+        <li><a href="../blog/index.html">博客文章</a></li>
+        <li><a href="../search/index.html">站内搜索</a></li>
+        <li><a href="../about/index.html">关于我们</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="site-main">
+    <div class="inner-page-wrap"><div class="container">
+  <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><span aria-current="page">使用教程</span></li></ol></nav>
+  <header class="page-header"><h1>使用教程（共 30 篇）</h1><p>面向普通读者的客户端配置、订阅导入与分流规则操作指南。</p></header>
+  <div class="layout-with-sidebar">
+    <section aria-label="使用教程文章列表"><div class="grid-2">
+  <article class="vp-card">
+    <a href="../blog/beginner-client-subscription-guide.html" class="card-media" aria-label="阅读 新手使用教程：客户端订阅导入、节点测速与基础分流配置指南">
+      <img src="../images/covers/beginner-client-subscription-guide.svg" alt="新手使用教程：客户端订阅导入、节点测速与基础分流配置指南 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-01">2026-10-01</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/beginner-client-subscription-guide.html">新手使用教程：客户端订阅导入、节点测速与基础分流配置指南</a></h3>
+      <p class="card-summary">从获取订阅链接到导入配置并开启规则模式（Rule）的三步基础流程。适合普通读者按步骤完成配置，并可结合 微风网络 Breezenet（¥8/月）或 灵猫 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/beginner-client-subscription-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/windows-clash-verge-rev-setup.html" class="card-media" aria-label="阅读 Windows 客户端 Clash Verge Rev 安装、订阅导入与 TUN 模式教程">
+      <img src="../images/covers/windows-clash-verge-rev-setup.svg" alt="Windows 客户端 Clash Verge Rev 安装、订阅导入与 TUN 模式教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-02">2026-10-02</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/windows-clash-verge-rev-setup.html">Windows 客户端 Clash Verge Rev 安装、订阅导入与 TUN 模式教程</a></h3>
+      <p class="card-summary">在 Windows 10/11 上安装 Clash Verge Rev、开启虚拟网卡 TUN 模式及开机自启。适合普通读者按步骤完成配置，并可结合 暮光网络（¥20/月）或 闪跃 FlashLeap 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/windows-clash-verge-rev-setup.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/windows-flclash-beginner-guide.html" class="card-media" aria-label="阅读 Windows 轻量客户端 FlClash 图文配置与订阅更新教程">
+      <img src="../images/covers/windows-flclash-beginner-guide.svg" alt="Windows 轻量客户端 FlClash 图文配置与订阅更新教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-03">2026-10-03</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/windows-flclash-beginner-guide.html">Windows 轻量客户端 FlClash 图文配置与订阅更新教程</a></h3>
+      <p class="card-summary">使用 FlClash 导入机场订阅链接、切换节点组与设置系统代理。适合普通读者按步骤完成配置，并可结合 飞猫云（¥7/月起）或 萤火虫（Firefly） 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/windows-flclash-beginner-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/windows-v2rayn-vless-trojan-guide.html" class="card-media" aria-label="阅读 Windows 端 v2rayN 导入订阅与 VLESS/Trojan 内核切换教程">
+      <img src="../images/covers/windows-v2rayn-vless-trojan-guide.svg" alt="Windows 端 v2rayN 导入订阅与 VLESS/Trojan 内核切换教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-04">2026-10-04</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/windows-v2rayn-vless-trojan-guide.html">Windows 端 v2rayN 导入订阅与 VLESS/Trojan 内核切换教程</a></h3>
+      <p class="card-summary">配置 v2rayN 的 Sing-box/Xray 核心、路由分流与延迟批量测速。适合普通读者按步骤完成配置，并可结合 大佬云（¥18/月）或 跨界 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/windows-v2rayn-vless-trojan-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/macos-clash-verge-rev-guide.html" class="card-media" aria-label="阅读 macOS（Apple Silicon/Intel）Clash Verge Rev 配置与权限授权指南">
+      <img src="../images/covers/macos-clash-verge-rev-guide.svg" alt="macOS（Apple Silicon/Intel）Clash Verge Rev 配置与权限授权指南 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-05">2026-10-05</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/macos-clash-verge-rev-guide.html">macOS（Apple Silicon/Intel）Clash Verge Rev 配置与权限授权指南</a></h3>
+      <p class="card-summary">解决 macOS 首次运行权限提示、安装服务助手与系统代理设置。适合普通读者按步骤完成配置，并可结合 无忧（¥19/月）或 隐形人 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/macos-clash-verge-rev-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/macos-stash-rule-config.html" class="card-media" aria-label="阅读 macOS 平台 Stash 客户端订阅管理与高级规则组配置教程">
+      <img src="../images/covers/macos-stash-rule-config.svg" alt="macOS 平台 Stash 客户端订阅管理与高级规则组配置教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-06">2026-10-06</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/macos-stash-rule-config.html">macOS 平台 Stash 客户端订阅管理与高级规则组配置教程</a></h3>
+      <p class="card-summary">在 macOS 上使用 Stash 管理多条机场订阅并设置流媒体自动分流。适合普通读者按步骤完成配置，并可结合 灵猫（¥25/月）或 飞V 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/macos-stash-rule-config.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/ios-shadowrocket-setup-guide.html" class="card-media" aria-label="阅读 iOS 小火箭 Shadowrocket 订阅导入、延迟测试与场景分流教程">
+      <img src="../images/covers/ios-shadowrocket-setup-guide.svg" alt="iOS 小火箭 Shadowrocket 订阅导入、延迟测试与场景分流教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-07">2026-10-07</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/ios-shadowrocket-setup-guide.html">iOS 小火箭 Shadowrocket 订阅导入、延迟测试与场景分流教程</a></h3>
+      <p class="card-summary">在 iPhone/iPad 上通过剪贴板或扫码导入订阅、开启按需连接与分流规则。适合普通读者按步骤完成配置，并可结合 闪跃 FlashLeap（¥24/月）或 梯子云 LadderCloud 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/ios-shadowrocket-setup-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/ios-quantumult-x-beginner-guide.html" class="card-media" aria-label="阅读 iOS 圈X（Quantumult X）机场订阅导入与策略组配置入门">
+      <img src="../images/covers/ios-quantumult-x-beginner-guide.svg" alt="iOS 圈X（Quantumult X）机场订阅导入与策略组配置入门 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-08">2026-10-08</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/ios-quantumult-x-beginner-guide.html">iOS 圈X（Quantumult X）机场订阅导入与策略组配置入门</a></h3>
+      <p class="card-summary">设置 Quantumult X 节点订阅、图标切换与常见海外服务分流策略。适合普通读者按步骤完成配置，并可结合 萤火虫（Firefly）（¥8/月）或 浪网 WaveNet 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/ios-quantumult-x-beginner-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/ios-loon-client-setup.html" class="card-media" aria-label="阅读 iOS 客户端 Loon 订阅更新、节点测速与自动切换教程">
+      <img src="../images/covers/ios-loon-client-setup.svg" alt="iOS 客户端 Loon 订阅更新、节点测速与自动切换教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-09">2026-10-09</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/ios-loon-client-setup.html">iOS 客户端 Loon 订阅更新、节点测速与自动切换教程</a></h3>
+      <p class="card-summary">在 Loon 中添加机场节点订阅、配置 URL-Test 自动优选与本地分流。适合普通读者按步骤完成配置，并可结合 跨界（¥20/月）或 灵动云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/ios-loon-client-setup.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/ios-stash-mobile-guide.html" class="card-media" aria-label="阅读 iOS 端 Stash 客户端订阅同步与 iCloud 配置备份教程">
+      <img src="../images/covers/ios-stash-mobile-guide.svg" alt="iOS 端 Stash 客户端订阅同步与 iCloud 配置备份教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-10">2026-10-10</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/ios-stash-mobile-guide.html">iOS 端 Stash 客户端订阅同步与 iCloud 配置备份教程</a></h3>
+      <p class="card-summary">利用 iCloud 在 iPhone 与 Mac 之间同步 Stash 订阅与分流策略。适合普通读者按步骤完成配置，并可结合 隐形人（¥24/月）或 全球云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/ios-stash-mobile-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/android-clash-meta-for-android-guide.html" class="card-media" aria-label="阅读 Android 安卓端 Clash Meta for Android 安装与订阅导入教程">
+      <img src="../images/covers/android-clash-meta-for-android-guide.svg" alt="Android 安卓端 Clash Meta for Android 安装与订阅导入教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-11">2026-10-11</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/android-clash-meta-for-android-guide.html">Android 安卓端 Clash Meta for Android 安装与订阅导入教程</a></h3>
+      <p class="card-summary">在安卓手机导入订阅链接、开启绕过局域网与分应用代理设置。适合普通读者按步骤完成配置，并可结合 飞V（¥4.9/月）或 跳跳鱼加速器 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/android-clash-meta-for-android-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/android-flclash-setup-guide.html" class="card-media" aria-label="阅读 Android 客户端 FlClash 跨平台同步配置与省电后台保活指南">
+      <img src="../images/covers/android-flclash-setup-guide.svg" alt="Android 客户端 FlClash 跨平台同步配置与省电后台保活指南 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-12">2026-10-12</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/android-flclash-setup-guide.html">Android 客户端 FlClash 跨平台同步配置与省电后台保活指南</a></h3>
+      <p class="card-summary">配置 FlClash 安卓版通知栏常驻与电池优化白名单，避免锁屏断流。适合普通读者按步骤完成配置，并可结合 梯子云 LadderCloud（¥25/月）或 微风网络 Breezenet 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/android-flclash-setup-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/android-v2rayng-setup-guide.html" class="card-media" aria-label="阅读 Android 端 v2rayNG 订阅更新、分应用代理与 Hysteria2 配置教程">
+      <img src="../images/covers/android-v2rayng-setup-guide.svg" alt="Android 端 v2rayNG 订阅更新、分应用代理与 Hysteria2 配置教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-13">2026-10-13</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/android-v2rayng-setup-guide.html">Android 端 v2rayNG 订阅更新、分应用代理与 Hysteria2 配置教程</a></h3>
+      <p class="card-summary">在 v2rayNG 中启用分应用代理，让国内银行与外卖应用直连。适合普通读者按步骤完成配置，并可结合 浪网 WaveNet（¥30/月）或 暮光网络 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/android-v2rayng-setup-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/android-nekobox-singbox-guide.html" class="card-media" aria-label="阅读 Android 客户端 NekoBox for Android（Sing-box）使用教程">
+      <img src="../images/covers/android-nekobox-singbox-guide.svg" alt="Android 客户端 NekoBox for Android（Sing-box）使用教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-14">2026-10-14</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/android-nekobox-singbox-guide.html">Android 客户端 NekoBox for Android（Sing-box）使用教程</a></h3>
+      <p class="card-summary">在 NekoBox 中导入多协议订阅并配置基于域名的精细分流规则。适合普通读者按步骤完成配置，并可结合 灵动云（¥20/月）或 飞猫云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/android-nekobox-singbox-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/linux-sing-box-cli-systemd-guide.html" class="card-media" aria-label="阅读 Linux 桌面与服务器部署 Sing-box 客户端及 systemd 守护教程">
+      <img src="../images/covers/linux-sing-box-cli-systemd-guide.svg" alt="Linux 桌面与服务器部署 Sing-box 客户端及 systemd 守护教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-15">2026-10-15</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/linux-sing-box-cli-systemd-guide.html">Linux 桌面与服务器部署 Sing-box 客户端及 systemd 守护教程</a></h3>
+      <p class="card-summary">在 Ubuntu/Debian 上配置 Sing-box JSON 与 systemd 开机自启服务。适合普通读者按步骤完成配置，并可结合 全球云（¥20/月）或 大佬云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/linux-sing-box-cli-systemd-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/linux-mihomo-proxy-env-guide.html" class="card-media" aria-label="阅读 Linux 终端环境配置 Mihomo 内核与 HTTP/SOCKS5 代理环境变量">
+      <img src="../images/covers/linux-mihomo-proxy-env-guide.svg" alt="Linux 终端环境配置 Mihomo 内核与 HTTP/SOCKS5 代理环境变量 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-16">2026-10-16</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/linux-mihomo-proxy-env-guide.html">Linux 终端环境配置 Mihomo 内核与 HTTP/SOCKS5 代理环境变量</a></h3>
+      <p class="card-summary">为终端 curl、git、apt 与 Docker 配置稳定的本地代理端口。适合普通读者按步骤完成配置，并可结合 跳跳鱼加速器（永久6折）或 无忧 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/linux-mihomo-proxy-env-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/openwrt-openclash-router-guide.html" class="card-media" aria-label="阅读 OpenWrt 软路由 OpenClash 安装、订阅导入与 Fake-IP 模式教程">
+      <img src="../images/covers/openwrt-openclash-router-guide.svg" alt="OpenWrt 软路由 OpenClash 安装、订阅导入与 Fake-IP 模式教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-17">2026-10-17</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/openwrt-openclash-router-guide.html">OpenWrt 软路由 OpenClash 安装、订阅导入与 Fake-IP 模式教程</a></h3>
+      <p class="card-summary">在软路由部署 OpenClash 实现全屋多设备统一分流与内网透明代理。适合普通读者按步骤完成配置，并可结合 微风网络 Breezenet（¥8/月）或 灵猫 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/openwrt-openclash-router-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/openwrt-passwall-homeproxy-guide.html" class="card-media" aria-label="阅读 OpenWrt 软路由 PassWall 与 HomeProxy 基础分流配置对比教程">
+      <img src="../images/covers/openwrt-passwall-homeproxy-guide.svg" alt="OpenWrt 软路由 PassWall 与 HomeProxy 基础分流配置对比教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-18">2026-10-18</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/openwrt-passwall-homeproxy-guide.html">OpenWrt 软路由 PassWall 与 HomeProxy 基础分流配置对比教程</a></h3>
+      <p class="card-summary">在低内存路由器上选择轻量透明代理插件并配置国内外分流。适合普通读者按步骤完成配置，并可结合 暮光网络（¥20/月）或 闪跃 FlashLeap 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/openwrt-passwall-homeproxy-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/subscription-converter-subconverter-guide.html" class="card-media" aria-label="阅读 订阅转换（Subconverter）使用教程：合并多机场订阅与自定义规则">
+      <img src="../images/covers/subscription-converter-subconverter-guide.svg" alt="订阅转换（Subconverter）使用教程：合并多机场订阅与自定义规则 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-19">2026-10-19</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/subscription-converter-subconverter-guide.html">订阅转换（Subconverter）使用教程：合并多机场订阅与自定义规则</a></h3>
+      <p class="card-summary">当主力与备用机场格式不同时，安全使用订阅转换合并节点列表。适合普通读者按步骤完成配置，并可结合 飞猫云（¥7/月起）或 萤火虫（Firefly） 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/subscription-converter-subconverter-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/tun-mode-vs-system-proxy-guide.html" class="card-media" aria-label="阅读 客户端 TUN 模式与系统代理有什么区别？何时开启 TUN 虚拟网卡">
+      <img src="../images/covers/tun-mode-vs-system-proxy-guide.svg" alt="客户端 TUN 模式与系统代理有什么区别？何时开启 TUN 虚拟网卡 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-20">2026-10-20</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/tun-mode-vs-system-proxy-guide.html">客户端 TUN 模式与系统代理有什么区别？何时开启 TUN 虚拟网卡</a></h3>
+      <p class="card-summary">解决命令行工具、游戏与桌面应用不走系统代理的问题。适合普通读者按步骤完成配置，并可结合 大佬云（¥18/月）或 跨界 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/tun-mode-vs-system-proxy-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/fake-ip-vs-redir-host-dns-guide.html" class="card-media" aria-label="阅读 Fake-IP 与 Redir-Host 模式怎么选？客户端 DNS 防泄漏配置教程">
+      <img src="../images/covers/fake-ip-vs-redir-host-dns-guide.svg" alt="Fake-IP 与 Redir-Host 模式怎么选？客户端 DNS 防泄漏配置教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-21">2026-10-21</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/fake-ip-vs-redir-host-dns-guide.html">Fake-IP 与 Redir-Host 模式怎么选？客户端 DNS 防泄漏配置教程</a></h3>
+      <p class="card-summary">理解两种 DNS 解析机制对访问速度、局域网设备与延迟测试的影响。适合普通读者按步骤完成配置，并可结合 无忧（¥19/月）或 隐形人 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/fake-ip-vs-redir-host-dns-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/rule-mode-custom-direct-proxy-guide.html" class="card-media" aria-label="阅读 自定义分流规则教程：如何指定特定网站直连或强制走某地区节点">
+      <img src="../images/covers/rule-mode-custom-direct-proxy-guide.svg" alt="自定义分流规则教程：如何指定特定网站直连或强制走某地区节点 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-22">2026-10-22</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/rule-mode-custom-direct-proxy-guide.html">自定义分流规则教程：如何指定特定网站直连或强制走某地区节点</a></h3>
+      <p class="card-summary">通过 DOMAIN-SUFFIX 与 GEOIP 规则精确控制 ChatGPT、Netflix 与国内站点。适合普通读者按步骤完成配置，并可结合 灵猫（¥25/月）或 飞V 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/rule-mode-custom-direct-proxy-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/git-ssh-terminal-proxy-setup.html" class="card-media" aria-label="阅读 开发者教程：为 Git、SSH、npm 与 pip 配置稳定的代理加速通道">
+      <img src="../images/covers/git-ssh-terminal-proxy-setup.svg" alt="开发者教程：为 Git、SSH、npm 与 pip 配置稳定的代理加速通道 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-23">2026-10-23</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/git-ssh-terminal-proxy-setup.html">开发者教程：为 Git、SSH、npm 与 pip 配置稳定的代理加速通道</a></h3>
+      <p class="card-summary">配置 ~/.gitconfig 与 ~/.ssh/config 的 ProxyCommand 提升仓库拉取速度。适合普通读者按步骤完成配置，并可结合 闪跃 FlashLeap（¥24/月）或 梯子云 LadderCloud 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/git-ssh-terminal-proxy-setup.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/docker-pull-proxy-daemon-guide.html" class="card-media" aria-label="阅读 Docker 拉取镜像加速教程：配置 daemon 代理走本地节点端口">
+      <img src="../images/covers/docker-pull-proxy-daemon-guide.svg" alt="Docker 拉取镜像加速教程：配置 daemon 代理走本地节点端口 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-24">2026-10-24</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/docker-pull-proxy-daemon-guide.html">Docker 拉取镜像加速教程：配置 daemon 代理走本地节点端口</a></h3>
+      <p class="card-summary">为 Docker Engine 配置 HTTP_PROXY 与 HTTPS_PROXY 解决镜像拉取超时。适合普通读者按步骤完成配置，并可结合 萤火虫（Firefly）（¥8/月）或 浪网 WaveNet 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/docker-pull-proxy-daemon-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/multi-airport-failover-group-guide.html" class="card-media" aria-label="阅读 双机场容灾配置教程：主力 + 备用节点自动故障切换（Fallback）">
+      <img src="../images/covers/multi-airport-failover-group-guide.svg" alt="双机场容灾配置教程：主力 + 备用节点自动故障切换（Fallback） 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-25">2026-10-25</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/multi-airport-failover-group-guide.html">双机场容灾配置教程：主力 + 备用节点自动故障切换（Fallback）</a></h3>
+      <p class="card-summary">在配置文件中设置 Fallback 策略组，主力线路波动时毫秒级切到备用机场。适合普通读者按步骤完成配置，并可结合 跨界（¥20/月）或 灵动云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/multi-airport-failover-group-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/url-test-auto-select-best-node.html" class="card-media" aria-label="阅读 自动测速选优（URL-Test）配置教程：告别手动频繁切换节点">
+      <img src="../images/covers/url-test-auto-select-best-node.svg" alt="自动测速选优（URL-Test）配置教程：告别手动频繁切换节点 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-26">2026-10-26</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/url-test-auto-select-best-node.html">自动测速选优（URL-Test）配置教程：告别手动频繁切换节点</a></h3>
+      <p class="card-summary">合理设置测速间隔与容差值（tolerance），兼顾连接稳定性与低延迟。适合普通读者按步骤完成配置，并可结合 隐形人（¥24/月）或 全球云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/url-test-auto-select-best-node.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/streaming-netflix-disney-node-selection.html" class="card-media" aria-label="阅读 流媒体观看配置教程：锁定非原生/原生节点与区域分流策略">
+      <img src="../images/covers/streaming-netflix-disney-node-selection.svg" alt="流媒体观看配置教程：锁定非原生/原生节点与区域分流策略 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-27">2026-10-27</time>
+        <span>· 7 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/streaming-netflix-disney-node-selection.html">流媒体观看配置教程：锁定非原生/原生节点与区域分流策略</a></h3>
+      <p class="card-summary">为 Netflix、Disney+ 与 YouTube 单独绑定香港/新加坡/日本策略组。适合普通读者按步骤完成配置，并可结合 飞V（¥4.9/月）或 跳跳鱼加速器 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/streaming-netflix-disney-node-selection.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/ai-tools-chatgpt-claude-node-routing.html" class="card-media" aria-label="阅读 AI 工具访问配置教程：为 ChatGPT 与 Claude 固定低风控地区节点">
+      <img src="../images/covers/ai-tools-chatgpt-claude-node-routing.svg" alt="AI 工具访问配置教程：为 ChatGPT 与 Claude 固定低风控地区节点 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-28">2026-10-28</time>
+        <span>· 8 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/ai-tools-chatgpt-claude-node-routing.html">AI 工具访问配置教程：为 ChatGPT 与 Claude 固定低风控地区节点</a></h3>
+      <p class="card-summary">避免频繁切换 IP 触发风控验证，固定美国/日本/新加坡优质落地节点。适合普通读者按步骤完成配置，并可结合 梯子云 LadderCloud（¥25/月）或 微风网络 Breezenet 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/ai-tools-chatgpt-claude-node-routing.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/subscription-update-failed-troubleshooting.html" class="card-media" aria-label="阅读 订阅更新失败怎么办？常见超时、证书报错与本地网络排查教程">
+      <img src="../images/covers/subscription-update-failed-troubleshooting.svg" alt="订阅更新失败怎么办？常见超时、证书报错与本地网络排查教程 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-01">2026-10-01</time>
+        <span>· 5 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/subscription-update-failed-troubleshooting.html">订阅更新失败怎么办？常见超时、证书报错与本地网络排查教程</a></h3>
+      <p class="card-summary">排查 DNS 污染、系统时间偏差、代理嵌套与链接过期导致的订阅拉取失败。适合普通读者按步骤完成配置，并可结合 浪网 WaveNet（¥30/月）或 暮光网络 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/subscription-update-failed-troubleshooting.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="vp-card">
+    <a href="../blog/tiaotiaoyu-checkin-and-single-device-guide.html" class="card-media" aria-label="阅读 跳跳鱼加速器使用教程：每日签到领 30 分钟、永久 6 折与单设备规范">
+      <img src="../images/covers/tiaotiaoyu-checkin-and-single-device-guide.svg" alt="跳跳鱼加速器使用教程：每日签到领 30 分钟、永久 6 折与单设备规范 操作流程示意图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <div class="card-body">
+      <div class="card-meta">
+        <a href="../tutorials/index.html" class="badge">使用教程</a>
+        <time datetime="2026-10-02">2026-10-02</time>
+        <span>· 6 分钟</span>
+      </div>
+      <h3 class="card-title"><a href="../blog/tiaotiaoyu-checkin-and-single-device-guide.html">跳跳鱼加速器使用教程：每日签到领 30 分钟、永久 6 折与单设备规范</a></h3>
+      <p class="card-summary">演示如何通过本站链接锁定永久 6 折、每日签到领免费时长并避免多设备冲突。适合普通读者按步骤完成配置，并可结合 灵动云（¥20/月）或 飞猫云 订阅快速上手。</p>
+      <div class="card-footer">
+        <span style="color: var(--text-muted); font-size: 0.8rem;">更新：2026-12-19</span>
+        <a href="../blog/tiaotiaoyu-checkin-and-single-device-guide.html" style="font-weight: 600;">阅读全文 →</a>
+      </div>
+    </div>
+  </article></div></section>
+    
+  <aside class="sidebar" aria-label="侧边栏">
+    <div class="sidebar-box">
+      <h3>站内搜索</h3>
+      <form action="../search/index.html" method="get" class="search-form" role="search">
+        <label for="sidebar-search" class="skip-link">搜索站内文章与品牌</label>
+        <input id="sidebar-search" type="search" name="q" class="search-input" placeholder="输入品牌名或关键词..." />
+        <button type="submit" class="btn btn-primary">搜索</button>
+      </form>
+    </div>
+    
+    <div class="sidebar-box">
+      <h3>热门栏目</h3>
+      <ul class="sidebar-list">
+        <li><a href="../recommendations/index.html">亏本机场推荐专题</a></li>
+        <li><a href="../rankings/index.html">机场排行与横向对照</a></li>
+        <li><a href="../brands/index.html">全部 16 个机场品牌</a></li>
+        <li><a href="../reviews/index.html">机场测评</a></li>
+        <li><a href="../knowledge/index.html">知识库</a></li>
+        <li><a href="../tutorials/index.html">使用教程</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-box">
+      <h3>热门机场直达</h3>
+      <ul class="sidebar-list">
+        <li><a href="../brands/breezenet.html">微风网络 Breezenet（¥8/月 / 200 GB/月）</a></li><li><a href="../brands/muguang.html">暮光网络（¥20/月 / 120 GB/月）</a></li><li><a href="../brands/feimao.html">飞猫云（¥7/月起 / 150 GB/月）</a></li><li><a href="../brands/dalaoyun.html">大佬云（¥18/月 / 180 GB/月）</a></li><li><a href="../brands/wuyou.html">无忧（¥19/月 / 100 GB/月）</a></li><li><a href="../brands/lingmao.html">灵猫（¥25/月 / 150 GB/月）</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-box">
+      <h3>近期更新</h3>
+      <ul class="sidebar-list">
+        <li><a href="../blog/beginner-client-subscription-guide.html">新手使用教程：客户端订阅导入、节点测速与基础分流配置指南</a><div style="font-size: 0.78rem; color: var(--text-muted);">2026-12-19</div></li><li><a href="../blog/windows-clash-verge-rev-setup.html">Windows 客户端 Clash Verge Rev 安装、订阅导入与 TUN 模式教程</a><div style="font-size: 0.78rem; color: var(--text-muted);">2026-12-19</div></li><li><a href="../blog/windows-flclash-beginner-guide.html">Windows 轻量客户端 FlClash 图文配置与订阅更新教程</a><div style="font-size: 0.78rem; color: var(--text-muted);">2026-12-19</div></li><li><a href="../blog/windows-v2rayn-vless-trojan-guide.html">Windows 端 v2rayN 导入订阅与 VLESS/Trojan 内核切换教程</a><div style="font-size: 0.78rem; color: var(--text-muted);">2026-12-19</div></li>
+      </ul>
+    </div>
+  </aside>
+  </div></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">亏本机场推荐</h2>
+          <p style="margin: 0 0 0.75rem;">
+            kuibenjichang.mom 致力于整理机场节点与机场品牌资料，提供透明的服务方案对照、实测体验记录、排行筛选与实用教程，帮助普通读者理性判断套餐性价比与适用场景。
+          </p>
+          <p style="margin: 0; font-size: 0.825rem; color: var(--text-muted);">
+            提示：各品牌套餐价格与线路状态可能随时间调整，具体请以品牌页面标注的更新时间与官网最新公告为准。
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-title">主要栏目</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">首页</a></li>
+          <li><a href="../brands/index.html">机场品牌</a></li>
+          <li><a href="../recommendations/index.html">机场推荐</a></li>
+          <li><a href="../rankings/index.html">机场排行</a></li>
+          <li><a href="../reviews/index.html">机场测评</a></li>
+          <li><a href="../knowledge/index.html">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">站点与说明</h3>
+          <ul class="footer-links">
+            <li><a href="../search/index.html">站内搜索</a></li>
+          <li><a href="../about/index.html">关于我们</a></li>
+          <li><a href="../contact/index.html">联系我们</a></li>
+          <li><a href="../privacy/index.html">隐私说明</a></li>
+          <li><a href="../sitemap.xml">站点地图</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 亏本机场推荐 (kuibenjichang.mom)</span>
+        <span>面向普通读者的机场节点与品牌资料整理站点</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  
+</body>
+</html>

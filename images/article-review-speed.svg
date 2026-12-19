@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" fill="#F0F9FF" />
+  <rect x="64" y="64" width="672" height="322" rx="16" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" />
+  <rect x="120" y="250" width="76" height="90" rx="8" fill="#0F4C81" />
+  <rect x="228" y="200" width="76" height="140" rx="8" fill="#0284C7" />
+  <rect x="336" y="160" width="76" height="180" rx="8" fill="#0F766E" />
+  <rect x="444" y="220" width="76" height="120" rx="8" fill="#38BDF8" />
+  <rect x="552" y="180" width="76" height="160" rx="8" fill="#0369A1" />
+  <text x="120" y="122" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700">节点实测：晚高峰延迟与带宽稳定性对比</text>
+</svg>

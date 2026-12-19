@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" fill="#F0FDFA" />
+  <rect x="48" y="48" width="704" height="354" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+  <circle cx="145" cy="158" r="44" fill="#0F766E" />
+  <path d="M126 162L166 140L153 181L145 164L126 162Z" fill="#FFFFFF" />
+  <text x="218" y="152" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">暮光网络</text>
+  <text x="218" y="198" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="21">专线节点 · 评分 9.3</text>
+  <rect x="102" y="264" width="182" height="64" rx="10" fill="#CCFBF1" />
+  <text x="128" y="304" fill="#0F766E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">¥20/月起</text>
+  <rect x="308" y="264" width="186" height="64" rx="10" fill="#E0F2FE" />
+  <text x="334" y="304" fill="#0F766E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">120 GB/月</text>
+  <rect x="518" y="264" width="182" height="64" rx="10" fill="#F1F5F9" />
+  <text x="544" y="304" fill="#334155" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600">¥0.167/GB</text>
+</svg>

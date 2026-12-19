@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <rect width="800" height="450" rx="16" fill="#0A365C" />
+  <circle cx="220" cy="225" r="95" stroke="#38BDF8" stroke-width="3" stroke-dasharray="8 8" />
+  <circle cx="560" cy="145" r="56" fill="#0284C7" fill-opacity="0.35" stroke="#7DD3FC" stroke-width="2" />
+  <circle cx="590" cy="315" r="64" fill="#0F766E" fill-opacity="0.45" stroke="#5EEAD4" stroke-width="2" />
+  <path d="M220 225L560 145M220 225L590 315M560 145L590 315" stroke="#BAE6FD" stroke-width="3" />
+  <circle cx="220" cy="225" r="18" fill="#FFFFFF" />
+  <circle cx="560" cy="145" r="12" fill="#38BDF8" />
+  <circle cx="590" cy="315" r="12" fill="#5EEAD4" />
+  <text x="165" y="385" fill="#E0F2FE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600">节点线路 · 套餐方案 · 实测记录</text>
+</svg>
